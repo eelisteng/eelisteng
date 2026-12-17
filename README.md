@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://github.com/eelisteng.png" width="128" alt="Eelis Teng 的头像" />
   <h1>Eelis Teng</h1>
-  <p><b>把想法，做成可以用的产品。</b></p>
+  <p><b>挖掘需求，打磨产品。</b></p>
   <p>I build products for the web, and share what I learn along the way.</p>
   <p>
     <a href="https://github.com/eelisteng">GitHub</a> ·
@@ -15,7 +15,7 @@
 
 ## 关于我
 
-我是 Eelis Teng，喜欢把想法做成能直接打开就用的小产品。多数项目自用起步，做得顺手了再整理成开源。
+我是 Eelis Teng，从第一性原理出发，挖掘潜在的用户需求，打磨可以实用的产品。
 
 Faith · Hope · Charity · Truth.
 
