@@ -2,7 +2,7 @@
   <img src="https://github.com/eelisteng.png" width="128" alt="Eelis Teng 的头像" />
   <h1>Eelis Teng</h1>
   <p><b>挖掘需求，打磨产品。</b></p>
-  <p>I build products for the web, and share what I learn along the way.</p>
+  <p>From first principles to products people actually use.</p>
   <p>
     <a href="https://github.com/eelisteng">GitHub</a> ·
     <a href="https://github.com/SisuMind">SisuMind</a> ·
@@ -15,9 +15,9 @@
 
 ## 关于我
 
-我是 Eelis Teng，从第一性原理出发，挖掘潜在的用户需求，打磨可以实用的产品。
+我是 Eelis Teng，从第一性原理出发做产品。
 
-Faith · Hope · Charity · Truth.
+*Faith · Hope · Charity · Truth.*
 
 ## 正在做 · Finnish Learn
 
@@ -56,7 +56,7 @@ Faith · Hope · Charity · Truth.
 
 ## 我的关注
 
-- **产品与开发**：Web 与桌面应用，以及让工具更好用的交互设计。
+- **需求与产品**：从第一性原理拆解问题，先想清楚「谁、在什么场景下、为什么需要」，再动手打磨。
 - **学习工具**：语言与词汇学习怎么用图像、语境和间隔重复变得更省力。
 - **数据与系统**：宏观数据可视化、事件驱动架构、交易终端。
 - **AI 实践**：亲自试新工具，把制作过程和实际限制记下来。
