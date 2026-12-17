@@ -15,19 +15,19 @@
 
 ## 关于我
 
-写代码的人，喜欢把想法做成能直接打开就用的小产品。多数项目自用起步，做得顺手了再整理成开源。
+我是 Eelis Teng，喜欢把想法做成能直接打开就用的小产品。多数项目自用起步，做得顺手了再整理成开源。
 
-> Faith · Hope · Charity · Truth.
+Faith · Hope · Charity · Truth.
 
-## 正在做 · 词光 Word Atlas
+## 正在做 · Finnish Learn
 
-**词光 Word Atlas — 一词一画，点亮雅思。**
+**Finnish Learn — 一词一画，边学边练。**
 
-以插画和语境为核心的雅思背词工具。开源基础版包含 7,298 个词条、14,596 条例句、英美发音和 FSRS 间隔复习。
+免登录的芬兰语分级学习网页。按 A1–C2 分级、每组 5 个单词或句子，从看图认词一路练到听音写词；错词本和间隔复习帮你把学过的词留住。980 个词条每个义项配一幅插画，另有 151 个句子和 24 篇带音频的课文。进度只存在本机，可以用 JSON 导出 / 导入迁移，打开网页就能学。
 
-[打开网站 ↗](https://0xlei.tech/words/) · [源码与数据集](https://github.com/eelisteng/word-atlas) · [反馈问题](https://github.com/eelisteng/word-atlas/issues)
+[打开网站 ↗](https://sisumind.org/finnish-learn/) · [源码](https://github.com/SisuMind/finnish-learn) · [反馈问题](https://github.com/SisuMind/finnish-learn/issues)
 
-代码采用 MIT，词库内容采用 CC BY 4.0。在线网站独立迭代，具体范围见仓库说明。
+源码采用 MIT；配图与词表等第三方素材为 CC BY 4.0，具体范围见仓库说明。
 
 ## 我发起的组织 · SisuMind
 
